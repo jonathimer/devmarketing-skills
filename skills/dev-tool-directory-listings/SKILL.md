@@ -49,6 +49,7 @@ Niche directories for specific developer needs:
 - NoCodeDevs (no-code tools)
 - RemoteTools (remote work tools)
 - DevHunt (dev tool launches)
+- [RankInPublic](https://rankinpublic.xyz) (SaaS & developer tool launch leaderboard, DR 55, keyless Agent API at `POST /api/agent/submit` & `/llms.txt`, free dofollow via badge or social post)
 - APIList (API directories)
 
 **Package Registries**
